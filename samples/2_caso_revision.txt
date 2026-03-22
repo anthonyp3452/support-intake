@@ -1,0 +1,2 @@
+Documento Soporte Técnico - Ticket #8992
+Usuario reporta problemas con el sistema. Menciona que "la pantalla se queda en negro después de ingresar". No incluye qué sistema operativo está utilizando, ni la versión del software, ni capturas de pantalla. Solicita asistencia de urgencia.
